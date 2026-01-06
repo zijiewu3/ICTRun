@@ -1,4 +1,5 @@
 import logging
+import sys
 import time
 import subprocess
 from typing import TypedDict
@@ -72,7 +73,7 @@ class TriggerCapability(IntersectBaseCapabilityImplementation):
         script_float_arg = script_name_and_args.script_float_arg
         logger.info("Attempting to trigger: " + script_name)
         if script_name in whitelist:
-            subprocess.run(["python", 'scripts/'+script_name,
+            subprocess.run([sys.executable, 'scripts/'+script_name,
                             str(script_str_arg), str(script_int_arg), str(script_float_arg)], check=True)
             return "Function has Run: "+script_name
         else:

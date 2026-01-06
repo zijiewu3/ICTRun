@@ -36,5 +36,5 @@ def sysarg_to_params(sys_arg):
         script_name = script_name,
         script_str_arg = script_str_arg,
         script_int_arg = script_int_arg,
-        script_float_art = script_float_arg,
+        script_float_arg = script_float_arg,
     )

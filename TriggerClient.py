@@ -66,6 +66,7 @@ def simple_event_callback(
 if __name__ == '__main__':
     all_args = sys.argv
     script_name_and_args = sysarg_to_params(all_args[1:])
+    print('client side script name and arg:', script_name_and_args)
     
     """
     step one: create configuration class, which handles user input validation - see the IntersectClientConfig class documentation for more info
